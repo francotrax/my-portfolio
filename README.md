@@ -117,6 +117,18 @@ Full-cycle development and technical ownership, including system architecture, d
 **Screenshots**
 
 ![Yazo Hero image](./assets/yazo/hero.png)
+
+<table>
+    <tr>
+        <td width="50%">
+            <img src="./assets/yazo/screenshots/feature-1.png" width=100% alt="Yazo AI SEO Keyword Research Tool">
+        </td>
+        <td width="50%">
+            <img src="./assets/yazo/screenshots/feature-4.png" width=100% alt="Yazo AI Domain Traffic Tool">
+        </td>
+    </tr>
+</table>
+
 ![Yazo AI Article Writer](./assets/yazo/screenshots/feature-2.png)
 ![Yazo AI SEO Keyword Research Tool](./assets/yazo/screenshots/feature-1.png)
 ![Yazo AI Domain Traffic Tool](./assets/yazo/screenshots/feature-4.png)
