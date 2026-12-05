@@ -154,13 +154,13 @@ _This project demonstrates my ability to independently architect and deliver a c
 
 ## 02. Vjezbaonica.hr – Online Learning & Fitness Platform
 
-## Project Overview
+### Project Overview
 
 Vjezbaonica.hr is an online learning platform focused on guided physical exercise programs for women during pregnancy. The platform provides an interactive learning environment where users can access structured exercise courses, follow lessons at their own pace, and track their learning progress.
 
 I contributed to the development of the platform, helping transform a standard WordPress website into a feature-rich e-learning environment with interactive course content, multimedia integration, progress tracking, administrative reporting, and an integrated social community.
 
-## My Role & Contributions
+### My Role & Contributions
 
 **WordPress Development & Customization**
 
