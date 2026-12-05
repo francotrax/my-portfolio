@@ -36,7 +36,7 @@ This repository showcases a selection of projects I've worked on, particularly d
 
 Below is a selection of projects I've worked on. Each project includes a brief overview, the technologies used, and screenshots showcasing the final result.
 
-## 01. Yazo - AI SEO Tool
+## 01. Yazo - AI-Powered SEO Content Platform
 
 ### Project Overview
 
@@ -152,7 +152,83 @@ Yazo was not only a technical project but also a commercially launched SaaS prod
 
 _This project demonstrates my ability to independently architect and deliver a complex, AI-powered SaaS application, combining full-stack engineering, cloud infrastructure, distributed processing, and modern AI technologies._
 
-## 02. Marija Selak Raspudić - Presidential Campaign Website
+## 02. ViCadia.com - PC Hardware Webzine
+
+### Project Overview
+
+Vicadia.com was a technology-focused online publication launched in 2020, specializing in PC hardware, component reviews, product comparisons, and performance benchmarks.
+
+The platform covered a wide range of computer hardware, including CPUs, GPUs, RAM, motherboards, power supplies, and other PC components. It provided readers with in-depth product reviews, curated product recommendations, buying guides, and technical benchmarks covering gaming performance and cryptocurrency mining, including GPU hashrates.
+
+Beyond traditional editorial content, Vicadia featured interactive hardware databases, product comparison tools, live pricing information, and affiliate integrations with major online retailers.
+
+I was responsible for the technical development and implementation of the platform, including its WordPress architecture, custom data processing systems, external API integrations, interactive data visualizations, automated background workers, and affiliate marketing infrastructure.
+
+### My Role & Contributions
+
+**Website Development & Content Platform**
+
+- Developed and maintained the technology publication using WordPress.
+- Implemented custom website functionality and frontend components.
+- Built content structures supporting hardware reviews, buying guides, product comparisons, and editorial articles.
+- Developed layouts optimized for technical content, product information, and data-heavy articles.
+- Applied performance and usability optimizations across the platform.
+
+**Hardware Databases & Product Research Tools**
+
+- Developed interactive and sortable databases covering graphics cards and motherboards.
+- Implemented structured hardware specifications and product information management.
+- Built dynamic tables allowing visitors to filter, sort, and compare hardware specifications.
+- Integrated external product data sources to retrieve and maintain up-to-date product information.
+- Connected product databases with Amazon and Newegg APIs to retrieve product details and pricing information.
+
+**API Integrations & Automated Data Processing**
+
+- Integrated external APIs, including Amazon and Newegg, for product information and price retrieval.
+- Developed automated scripts for fetching and updating product prices.
+- Built background workers responsible for collecting, processing, and maintaining hardware and product data.
+- Implemented Selenium-based web scraping workflows for automated data collection.
+- Connected automated data processing scripts and background workers with MySQL databases.
+- Developed data synchronization workflows to keep product databases and comparison tables updated.
+
+**Interactive Data Visualization & Benchmarking**
+
+- Implemented interactive performance charts using Chart.js.
+- Developed data visualizations for gaming benchmarks and GPU performance comparisons.
+- Integrated cryptocurrency mining benchmarks, including GPU hashrates.
+- Built structured performance comparison tables using TablePress.
+- Connected hardware specifications, benchmark results, and comparison tables to MySQL databases.
+
+**Affiliate Marketing & Monetization**
+
+- Integrated Amazon and Rakuten affiliate marketing programs.
+- Developed product linking functionality connecting editorial content and hardware databases with retailer product listings.
+- Integrated product pricing information from external retailers.
+- Implemented product recommendation and comparison workflows to support purchasing decisions.
+- Developed the technical infrastructure connecting product research content with affiliate monetization.
+
+### Business Impact & Commercial Validation
+
+Vicadia.com operated for approximately three years and generated measurable commercial results through its content, product research tools, and affiliate marketing infrastructure.
+
+- **€21,000+** in affiliate commissions generated.
+- **$1,000,000+** in referred product sales through affiliate links.
+- **500,000+** unique visitors attracted over three years of operation.
+
+These results demonstrate the commercial potential of the platform and the effectiveness of combining technical product research tools, editorial content, organic traffic, and affiliate marketing.
+
+### Project Scope
+
+End-to-end website development and technical implementation, hardware database development, external API integrations, automated data collection, background processing, interactive data visualization, affiliate marketing infrastructure, and performance optimization.
+
+### Screenshots
+
+![Vicadia.com Homepage](./assets/vicadia/hero.jpg)
+![Vicadia.com Traffic Statistics](./assets/vicadia/stats.png)
+
+_Vicadia.com demonstrates my ability to develop and operate a data-driven technology publication, combining custom data processing systems, third-party API integrations, interactive product research tools, automated workflows, and a commercially successful affiliate marketing model._
+
+## 03. Marija Selak Raspudić - Presidential Campaign Website
 
 ### Project Overview
 
@@ -221,7 +297,7 @@ WordPress development and customization, donation tracking, application and data
 
 _This project demonstrates my ability to develop and secure public-facing web platforms where reliability, performance, data protection, and infrastructure security are critical requirements._
 
-## 03. Vjezbaonica.hr – Online Learning & Fitness Platform
+## 04. Vjezbaonica.hr – Online Learning & Fitness Platform
 
 ### Project Overview
 
@@ -279,7 +355,7 @@ WordPress development and customization, LMS functionality, interactive course e
 
 _This project demonstrates my experience extending WordPress beyond traditional content management into a customized e-learning platform, combining interactive educational experiences, user progress tracking, analytics, and social community functionality._
 
-## 04. Olovka.com.hr - Online Educational Platform
+## 05. Olovka.com.hr - Online Educational Platform
 
 ### Project Overview
 
