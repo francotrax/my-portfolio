@@ -152,7 +152,7 @@ Yazo was not only a technical project but also a commercially launched SaaS prod
 
 _This project demonstrates my ability to independently architect and deliver a complex, AI-powered SaaS application, combining full-stack engineering, cloud infrastructure, distributed processing, and modern AI technologies._
 
-## 02. Vjezbaonica.hr
+## 02. Vjezbaonica.hr – Online Learning & Fitness Platform
 
 ## Project Overview
 
