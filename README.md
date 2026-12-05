@@ -152,7 +152,76 @@ Yazo was not only a technical project but also a commercially launched SaaS prod
 
 _This project demonstrates my ability to independently architect and deliver a complex, AI-powered SaaS application, combining full-stack engineering, cloud infrastructure, distributed processing, and modern AI technologies._
 
-## 02. Vjezbaonica.hr – Online Learning & Fitness Platform
+## 02. Marija Selak Raspudić - Presidential Campaign Website
+
+### Project Overview
+
+A website developed for the presidential campaign of Marija Selak Raspudić, designed to serve as the campaign's central online presence and communication platform.
+
+The website provided visitors with access to campaign information, news, announcements, and opportunities to support the campaign through donations.
+
+Given the public visibility and time-sensitive nature of a presidential campaign, particular attention was paid to website performance, security, availability, spam prevention, and reliable communication infrastructure.
+
+I was responsible for the WordPress website development and implementation of several custom features and technical optimizations, ensuring a secure, performant, and reliable platform throughout the campaign.
+
+### My Role & Contributions
+
+**WordPress Development & Customization**
+
+- Developed and customized the WordPress website to meet the campaign's requirements.
+- Implemented responsive layouts and frontend functionality.
+- Developed and customized website components and content structures.
+- Applied modern web development practices to ensure maintainability, usability, and cross-device compatibility.
+
+**Donation Tracking & Campaign Functionality**
+
+- Implemented a donation tracking system to support the campaign's fundraising activities.
+- Developed functionality for recording and monitoring campaign donations.
+- Integrated donation-related workflows into the website.
+- Ensured reliable handling of donation submissions and associated data.
+
+**Security & Infrastructure Protection**
+
+- Implemented advanced website and database security measures.
+- Hardened the WordPress environment to reduce potential attack surfaces.
+- Integrated Cloudflare to provide an additional layer of protection against malicious traffic, automated bots, and abusive requests.
+- Implemented rate limiting to help prevent automated abuse and excessive request activity.
+- Introduced spam protection mechanisms for website forms and user submissions.
+- Applied additional security measures to protect sensitive application data.
+
+**Performance & optimization**
+
+- Optimized website loading performance and overall responsiveness.
+- Implemented caching and frontend optimization techniques.
+- Optimized website resources to improve page loading times.
+- Configured Cloudflare-related performance and protection features.
+- Focused on maintaining a reliable user experience during periods of increased campaign visibility and traffic.
+
+**Email Communication Reliability**
+
+-Configured and optimized email delivery infrastructure.
+
+- Implemented measures to improve email deliverability and reduce the likelihood of campaign communications being classified as spam.
+- Ensured reliable processing of website-generated email notifications.
+
+**SEO & Social Media Integration**
+
+- Implemented structured metadata and Schema.org markup to improve search engine understanding of website content.
+- Configured Open Graph metadata for rich link previews when sharing website content on social media.
+- Optimized page metadata, titles, and descriptions for search engine visibility.
+- Ensured campaign articles and announcements were properly presented when shared across social platforms.
+
+### Project Scope
+
+WordPress development and customization, donation tracking, application and database security, Cloudflare integration, bot and spam protection, rate limiting, email deliverability, performance optimization, structured SEO data, and social media integration.
+
+### Screenshots
+
+![MSR Homepage](./assets/msr/msr_compressed.jpg)
+
+_This project demonstrates my ability to develop and secure public-facing web platforms where reliability, performance, data protection, and infrastructure security are critical requirements._
+
+## 03. Vjezbaonica.hr – Online Learning & Fitness Platform
 
 ### Project Overview
 
