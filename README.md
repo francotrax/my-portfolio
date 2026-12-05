@@ -106,6 +106,7 @@ I independently designed, architected, and developed the entire platform from th
 | Database | PostgreSQL |
 | Background Processing | Redis |
 | Infrastructure | Docker, Kubernetes |
+| Logging & Monitoring | Sentry |
 | AI & Machine Learning | LLMs, RAG |
 | Data Visualization | ApexCharts.js |
 | Payments | Stripe |
@@ -136,5 +137,16 @@ Full-cycle development and technical ownership, including system architecture, d
         </td>
     </tr>
 </table>
+
+**Business Impact & Commercial Validation**
+
+Yazo was not only a technical project but also a commercially launched SaaS product.
+
+- Successfully launched and distributed through AppSumo.
+- Generated revenue through the AppSumo marketplace.
+- Validated market demand for the platform's AI-powered SEO capabilities.
+
+**Commercial Performance**
+![Yazo LTD Revenue Report](./assets/yazo/revenue-report.png)
 
 _This project demonstrates my ability to independently architect and deliver a complex, AI-powered SaaS application, combining full-stack engineering, cloud infrastructure, distributed processing, and modern AI technologies._
