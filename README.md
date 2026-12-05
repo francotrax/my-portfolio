@@ -147,6 +147,6 @@ Yazo was not only a technical project but also a commercially launched SaaS prod
 - Validated market demand for the platform's AI-powered SEO capabilities.
 
 **Commercial Performance**
-![Yazo LTD Revenue Report](./assets/yazo/revenue-report.png)
+![Yazo LTD Revenue Report](./assets/yazo/revenue-report-1.png)
 
 _This project demonstrates my ability to independently architect and deliver a complex, AI-powered SaaS application, combining full-stack engineering, cloud infrastructure, distributed processing, and modern AI technologies._
