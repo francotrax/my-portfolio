@@ -169,7 +169,6 @@ I was responsible for the technical development and implementation of the platfo
 **Website Development & Content Platform**
 
 - Developed and maintained the technology publication using WordPress.
-- Implemented custom website functionality and frontend components.
 - Built content structures supporting hardware reviews, buying guides, product comparisons, and editorial articles.
 - Developed layouts optimized for technical content, product information, and data-heavy articles.
 - Applied performance and usability optimizations across the platform.
@@ -177,7 +176,6 @@ I was responsible for the technical development and implementation of the platfo
 **Hardware Databases & Product Research Tools**
 
 - Developed interactive and sortable databases covering graphics cards and motherboards.
-- Implemented structured hardware specifications and product information management.
 - Built dynamic tables allowing visitors to filter, sort, and compare hardware specifications.
 - Integrated external product data sources to retrieve and maintain up-to-date product information.
 - Connected product databases with Amazon and Newegg APIs to retrieve product details and pricing information.
@@ -185,7 +183,6 @@ I was responsible for the technical development and implementation of the platfo
 **API Integrations & Automated Data Processing**
 
 - Integrated external APIs, including Amazon and Newegg, for product information and price retrieval.
-- Developed automated scripts for fetching and updating product prices.
 - Built background workers responsible for collecting, processing, and maintaining hardware and product data.
 - Implemented Selenium-based web scraping workflows for automated data collection.
 - Connected automated data processing scripts and background workers with MySQL databases.
@@ -196,7 +193,6 @@ I was responsible for the technical development and implementation of the platfo
 - Implemented interactive performance charts using Chart.js.
 - Developed data visualizations for gaming benchmarks and GPU performance comparisons.
 - Integrated cryptocurrency mining benchmarks, including GPU hashrates.
-- Built structured performance comparison tables using TablePress.
 - Connected hardware specifications, benchmark results, and comparison tables to MySQL databases.
 
 **Affiliate Marketing & Monetization**
@@ -212,7 +208,7 @@ I was responsible for the technical development and implementation of the platfo
 Vicadia.com operated for approximately three years and generated measurable commercial results through its content, product research tools, and affiliate marketing infrastructure.
 
 - **€21,000+** in affiliate commissions generated.
-- **$1,000,000+** in referred product sales through affiliate links.
+- **€1,000,000+** in referred product sales through affiliate links.
 - **500,000+** unique visitors attracted over three years of operation.
 
 These results demonstrate the commercial potential of the platform and the effectiveness of combining technical product research tools, editorial content, organic traffic, and affiliate marketing.
@@ -252,7 +248,6 @@ I was responsible for the WordPress website development and implementation of se
 **Donation Tracking & Campaign Functionality**
 
 - Implemented a donation tracking system to support the campaign's fundraising activities.
-- Developed functionality for recording and monitoring campaign donations.
 - Integrated donation-related workflows into the website.
 - Ensured reliable handling of donation submissions and associated data.
 
@@ -269,14 +264,12 @@ I was responsible for the WordPress website development and implementation of se
 
 - Optimized website loading performance and overall responsiveness.
 - Implemented caching and frontend optimization techniques.
-- Optimized website resources to improve page loading times.
 - Configured Cloudflare-related performance and protection features.
 - Focused on maintaining a reliable user experience during periods of increased campaign visibility and traffic.
 
 **Email Communication Reliability**
 
--Configured and optimized email delivery infrastructure.
-
+- Configured and optimized email delivery infrastructure.
 - Implemented measures to improve email deliverability and reduce the likelihood of campaign communications being classified as spam.
 - Ensured reliable processing of website-generated email notifications.
 
@@ -319,7 +312,6 @@ I contributed to the development of the platform, helping transform a standard W
 
 - Helped develop an interactive online learning environment for structured exercise courses.
 - Implemented course and lesson organization, allowing users to navigate learning materials in a structured manner.
-- Developed interactive learning experiences combining different content formats.
 - Implemented lesson and course completion tracking, allowing users to monitor their individual learning progress.
 - Integrated interactive elements and buttons to enhance user engagement and course navigation.
 
@@ -328,13 +320,11 @@ I contributed to the development of the platform, helping transform a standard W
 - Integrated Vimeo-hosted video content directly into online lessons.
 - Implemented PDF document integration with an embedded PDF viewer.
 - Developed mixed-content lesson layouts combining videos, documents, and interactive elements.
-- Created a seamless learning experience that allowed users to access educational materials without leaving the platform.
 
 **Administrative Reporting & Analytics**
 
 - Implemented administrative reporting functionality to help the platform owner monitor course and lesson performance.
 - Developed analytics capabilities for evaluating user engagement and learning progress.
-- Enabled the analysis of lesson and course completion data.
 - Provided insights into which lessons and courses performed best and which presented greater challenges for users.
 - Helped the platform owner make data-informed decisions about course content and educational materials.
 
@@ -386,7 +376,7 @@ I developed the platform using WordPress, focusing on content organization, sear
 **Monetization & Advertising**
 
 - Integrated display advertising to support website monetization.
-  -Implemented advertising placements while maintaining a balanced content-reading experience.
+- Implemented advertising placements while maintaining a balanced content-reading experience.
 
 ### Project Scope
 
