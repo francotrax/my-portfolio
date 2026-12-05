@@ -116,7 +116,7 @@ Full-cycle development and technical ownership, including system architecture, d
 
 **Screenshots**
 
-![Yazo Hero image](./assets/yazo/hero.png)
+![Yazo AI Article Writer](./assets/yazo/screenshots/feature-2.png)
 
 <table>
     <tr>
@@ -136,7 +136,5 @@ Full-cycle development and technical ownership, including system architecture, d
         </td>
     </tr>
 </table>
-
-![Yazo AI Article Writer](./assets/yazo/screenshots/feature-2.png)
 
 _This project demonstrates my ability to independently architect and deliver a complex, AI-powered SaaS application, combining full-stack engineering, cloud infrastructure, distributed processing, and modern AI technologies._
