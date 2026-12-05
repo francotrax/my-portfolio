@@ -112,10 +112,11 @@ I independently designed, architected, and developed the entire platform from th
 | Payments | Stripe |
 | Integrations | External REST APIs |
 
-**Project Scope**
+### Project Scope
+
 Full-cycle development and technical ownership, including system architecture, database modeling, infrastructure design, backend and frontend development, AI engineering, third-party integrations, payment processing, and application security.
 
-**Screenshots**
+### Screenshots
 
 ![Yazo AI Article Writer](./assets/yazo/screenshots/feature-2.png)
 
@@ -138,7 +139,7 @@ Full-cycle development and technical ownership, including system architecture, d
     </tr>
 </table>
 
-**Business Impact & Commercial Validation**
+### Business Impact & Commercial Validation
 
 Yazo was not only a technical project but also a commercially launched SaaS product.
 
@@ -150,3 +151,61 @@ Yazo was not only a technical project but also a commercially launched SaaS prod
 ![Yazo LTD Revenue Report](./assets/yazo/revenue-report-1.png)
 
 _This project demonstrates my ability to independently architect and deliver a complex, AI-powered SaaS application, combining full-stack engineering, cloud infrastructure, distributed processing, and modern AI technologies._
+
+## 02. Vjezbaonica.hr
+
+## Project Overview
+
+Vjezbaonica.hr is an online learning platform focused on guided physical exercise programs for women during pregnancy. The platform provides an interactive learning environment where users can access structured exercise courses, follow lessons at their own pace, and track their learning progress.
+
+I contributed to the development of the platform, helping transform a standard WordPress website into a feature-rich e-learning environment with interactive course content, multimedia integration, progress tracking, administrative reporting, and an integrated social community.
+
+## My Role & Contributions
+
+**WordPress Development & Customization**
+
+- Contributed to the development and customization of the WordPress website.
+- Implemented custom CSS and frontend styling to achieve the desired user experience.
+- Developed and customized website functionality to support the platform's specific requirements.
+- Implemented caching and performance optimization techniques.
+- Improved website performance, loading times, and overall usability.
+
+**Learning Management System (LMS)**
+
+- Helped develop an interactive online learning environment for structured exercise courses.
+- Implemented course and lesson organization, allowing users to navigate learning materials in a structured manner.
+- Developed interactive learning experiences combining different content formats.
+- Implemented lesson and course completion tracking, allowing users to monitor their individual learning progress.
+- Integrated interactive elements and buttons to enhance user engagement and course navigation.
+
+**Multimedia & Educational Content Integration**
+
+- Integrated Vimeo-hosted video content directly into online lessons.
+- Implemented PDF document integration with an embedded PDF viewer.
+- Developed mixed-content lesson layouts combining videos, documents, and interactive elements.
+- Created a seamless learning experience that allowed users to access educational materials without leaving the platform.
+
+**Administrative Reporting & Analytics**
+
+- Implemented administrative reporting functionality to help the platform owner monitor course and lesson performance.
+- Developed analytics capabilities for evaluating user engagement and learning progress.
+- Enabled the analysis of lesson and course completion data.
+- Provided insights into which lessons and courses performed best and which presented greater challenges for users.
+- Helped the platform owner make data-informed decisions about course content and educational materials.
+
+**Social Community & User Engagement**
+
+- Integrated and customized BuddyPress to provide an internal social networking environment.
+- Implemented community functionality that allowed users to interact within the platform.
+- Extended the website beyond traditional e-learning functionality by introducing social and community-driven features.
+
+### Project Scope
+
+WordPress development and customization, LMS functionality, interactive course experiences, multimedia integration, learning progress tracking, administrative analytics, community integration, and website performance optimization.
+
+### Screenshots
+
+![Vjezbaonica.hr Homepage](./assets/vjezbaonica/hero.jpg)
+![Vjezbaonica.hr LMS](./assets/vjezbaonica/lms.png)
+
+_This project demonstrates my experience extending WordPress beyond traditional content management into a customized e-learning platform, combining interactive educational experiences, user progress tracking, analytics, and social community functionality._
