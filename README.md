@@ -418,7 +418,7 @@ WordPress development and customization, educational content architecture, front
 
 ### Screenshots
 
-![Olovka Homepage](./assets/olovka/olovka-1_compressed.jpg)
-![Olovka Blog](./assets/olovka/olovka-2_compressed.jpg)
+![Olovka Homepage](./assets/olovka/homepage.jpg)
+![Olovka Blog](./assets/olovka/blog.jpg)
 
 _This project demonstrates my experience developing content-driven platforms with a focus on information architecture, organic search visibility, performance, monetization, and scalable content management._
