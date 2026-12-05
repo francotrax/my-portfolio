@@ -4,7 +4,7 @@ A collection of selected web development projects I've designed and developed th
 
 ## About Me
 
-I'm a web developer with experience in designing, developing, and maintaining modern websites and web applications.
+Hi! My name is Franjo Pešut and I'm a web developer with experience in designing, developing, and maintaining modern websites and web applications.
 
 Throughout my career, I've had the opportunity to work on a variety of projects, ranging from small business websites to more complex web applications. My work has involved both frontend and backend development, with a focus on building functional, responsive, and user-friendly digital experiences.
 
