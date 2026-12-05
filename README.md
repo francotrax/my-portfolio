@@ -278,3 +278,71 @@ WordPress development and customization, LMS functionality, interactive course e
 ![Vjezbaonica.hr LMS](./assets/vjezbaonica/lms.png)
 
 _This project demonstrates my experience extending WordPress beyond traditional content management into a customized e-learning platform, combining interactive educational experiences, user progress tracking, analytics, and social community functionality._
+
+## 04. Olovka.com.hr - Online Educational Platform
+
+### Project Overview
+
+Olovka.com.hr is an online educational platform designed to help Croatian students access study materials, learning guides, and educational resources across a wide range of academic subjects.
+
+Inspired by platforms such as SparkNotes, the website provides structured educational content covering subjects including Croatian language and literature, philosophy, sociology, history, and other areas relevant to the Croatian education system.
+
+The platform was built to make educational materials easily accessible, searchable, and organized, providing students with a centralized resource for studying, learning, and exam preparation.
+
+I was responsible for the website development and technical implementation, focusing on performance, content organization, search engine optimization, security, and monetization.
+
+### My Role & Contributions
+
+**WordPress Development & Customization**
+
+- Developed and customized the WordPress website to support an educational content platform.
+- Implemented content structures and organizational systems for multiple academic subjects.
+- Customized website templates and frontend components to provide a consistent reading and learning experience.
+- Applied modern web development practices to ensure maintainability, usability, and cross-device compatibility.
+- Optimized the website architecture to support a growing library of educational materials.
+
+**Content Architecture & User Experience**
+
+- Implemented structured content organization across multiple educational categories.
+- Developed navigation and content discovery functionality to help students find relevant learning materials.
+- Optimized article layouts and reading experiences for educational content.
+- Focused on clear information hierarchy and accessible presentation of study materials.
+
+**Performance & Optimizations**
+
+- Implemented caching mechanisms to improve website loading performance.
+- Optimized frontend resources and website assets.
+- Applied performance optimization techniques to reduce loading times.
+- Focused on delivering a responsive experience across desktop and mobile devices.
+
+**SEO & Content Discoverability**
+
+- Applied SEO best practices to improve the discoverability of educational content.
+- Optimized page structures, metadata, and content organization for search engines.
+- Implemented structured content architecture to support search engine indexing.
+- Focused on making individual study guides and educational resources easily discoverable through organic search.
+
+**Monetization & Advertising**
+
+- Implemented advertising functionality to support website monetization.
+- Integrated advertising placements into the website layout.
+- Balanced advertising implementation with content readability and user experience.
+- Optimized website structure to accommodate advertising while maintaining performance.
+
+**Security & Website Protection**
+
+- Implemented website security best practices.
+- Introduced protection mechanisms against automated bots and spam.
+- Applied measures to protect website forms and public-facing functionality.
+- Focused on maintaining website reliability and protecting the platform from automated abuse.
+
+### Project Scope
+
+WordPress development and customization, educational content architecture, frontend development, content discoverability, SEO optimization, advertising integration, performance optimization, and website security.
+
+### Screenshots
+
+![Olovka Homepage](./assets/olovka/olovka-1_compressed.jpg)
+![Olovka Blog](./assets/olovka/olovka-2_compressed.jpg)
+
+_This project demonstrates my experience developing content-driven platforms with a focus on information architecture, organic search visibility, performance, monetization, and scalable content management._
