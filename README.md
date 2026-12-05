@@ -36,8 +36,6 @@ This repository showcases a selection of projects I've worked on, particularly d
 
 Below is a selection of projects I've worked on. Each project includes a brief overview, the technologies used, and screenshots showcasing the final result.
 
----
-
 ## 01. Yazo - AI SEO Tool
 
 ### Project Overview
@@ -107,7 +105,7 @@ I independently designed, architected, and developed the entire platform from th
 | UI & Styling | HTML5, CSS3, Bootstrap |
 | Database | PostgreSQL |
 | Background Processing | Redis |
-| Infrastructure | Kubernetes |
+| Infrastructure | Docker, Kubernetes |
 | AI & Machine Learning | LLMs, RAG |
 | Data Visualization | ApexCharts.js |
 | Payments | Stripe |
@@ -119,5 +117,10 @@ Full-cycle development and technical ownership, including system architecture, d
 **Screenshots**
 
 ![Yazo Hero image](./assets/yazo/hero.png)
+![Yazo AI Article Writer](./assets/yazo/screenshots/feature-2.png)
+![Yazo AI SEO Keyword Research Tool](./assets/yazo/screenshots/feature-1.png)
+![Yazo AI Domain Traffic Tool](./assets/yazo/screenshots/feature-4.png)
+![Yazo AI Text Processing Tool](./assets/yazo/screenshots/feature-5.png)
+![Yazo AI SERP Checker](./assets/yazo/screenshots/feature-3.png)
 
 _This project demonstrates my ability to independently architect and deliver a complex, AI-powered SaaS application, combining full-stack engineering, cloud infrastructure, distributed processing, and modern AI technologies._
