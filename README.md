@@ -127,12 +127,16 @@ Full-cycle development and technical ownership, including system architecture, d
             <img src="./assets/yazo/screenshots/feature-4.png" width=100% alt="Yazo AI Domain Traffic Tool">
         </td>
     </tr>
+    <tr>
+        <td width="50%">
+            <img src="./assets/yazo/screenshots/feature-5.png" width=100% alt="Yazo AI Text Processing Tool">
+        </td>
+        <td width="50%">
+            <img src="./assets/yazo/screenshots/feature-3.png" width=100% alt="Yazo AI SERP Checker">
+        </td>
+    </tr>
 </table>
 
 ![Yazo AI Article Writer](./assets/yazo/screenshots/feature-2.png)
-![Yazo AI SEO Keyword Research Tool](./assets/yazo/screenshots/feature-1.png)
-![Yazo AI Domain Traffic Tool](./assets/yazo/screenshots/feature-4.png)
-![Yazo AI Text Processing Tool](./assets/yazo/screenshots/feature-5.png)
-![Yazo AI SERP Checker](./assets/yazo/screenshots/feature-3.png)
 
 _This project demonstrates my ability to independently architect and deliver a complex, AI-powered SaaS application, combining full-stack engineering, cloud infrastructure, distributed processing, and modern AI technologies._
